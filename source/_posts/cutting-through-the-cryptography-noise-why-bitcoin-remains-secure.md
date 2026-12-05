@@ -8,6 +8,7 @@ categories:
 - 比特币主网
 tags:
 - 文化
+Mathjax: true
 ---
 
 
@@ -29,7 +30,7 @@ tags:
 >
 > 就译者所知，在近期关于 RSA 的风言风语中，唯一公开了的相关工作是谷歌在 2026 年 11 月出版的六篇论文（据称在人类研究员给出提示后不再干预、完全由 AI 完成）中的两篇。其一为《[Unconditional Integer Factorization in Time](http://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization) $L_{N}[1/3, O(1)]$》 ，其二为《[Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/discrete_logarithm)》。
 >
-> 译者没有能力阅读和评价这些论文。后者应与 RSA 无关，因为 RSA 并不是在 “Smal Characteristic（小特征）” 的有限域上工作的。硬件签名器厂商 Ledger 的 CTO Charles Guillemet 则[解释](https://x.com/P3b7_/status/2125717404374475179)说前者的工作并不是提出一种更快的因式分解算法，而是为已知最快的算法（“数域筛法”）的计算复杂性首次作出完整的证明。
+> 译者没有能力阅读和评价这些论文。后者应与 RSA 无关，因为 RSA 并不是在 “Small Characteristic（小特征）” 的有限域上工作的。硬件签名器厂商 Ledger 的 CTO Charles Guillemet 则[解释](https://x.com/P3b7_/status/2125717404374475179)说前者的工作并不是提出一种更快的因式分解算法，而是为已知最快的算法（“数域筛法”）的计算复杂性首次作出完整的证明。
 
 更早的关于 AI 攻破 RSA 的谣言可以追溯到 [AI 公司 Anthropic 的一组研究论文](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf?ref=blog.blockstream.com)。但正如 Adam Back [指出的](https://x.com/adam3us/status/2128378072122695864?ref=blog.blockstream.com)：这些论文没有攻破任何东西，甚至跟 RSA 无关。
 
