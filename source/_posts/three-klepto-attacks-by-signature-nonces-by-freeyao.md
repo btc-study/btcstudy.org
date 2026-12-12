@@ -1,6 +1,6 @@
 ---
 title: '借签名 nonce 外泄私钥的三种攻击'
-author: '签名必须公开 R = k·G，而 k 由设备自选'
+author: 'freeyao'
 date: '2026/12/10 18:54:14'
 cover: ''
 excerpt: '签名必须公开 R = k·G，而 k 由设备自选'
