@@ -16,7 +16,7 @@ tags:
 
 
 
-在我们的《[一种比特币密码学升级设计](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)》帖子（[中文译本](https://www.btcstudy.org/2026/12/09/design-for-a-bitcoin-cryptography-upgrade/)）中，许多评论都质疑 “[Tripwire](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U/m/htpzI5r3AgAJ)” 存在的意义，或者为什么无法绕过它。我希望讲清楚为什么我认为设置它有重要一位。
+在我们的《[一种比特币密码学升级设计](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338)》帖子（[中文译本](https://www.btcstudy.org/2026/12/09/design-for-a-bitcoin-cryptography-upgrade/)）中，许多评论都质疑 “[Tripwire](https://groups.google.com/g/bitcoindev/c/aWYtPLVPZ3U/m/htpzI5r3AgAJ)” 存在的意义，或者为什么无法绕过它。我希望讲清楚为什么我认为设置它有重要意义。
 
 我认为，争论的基本点在于，是否要让一种输出类型，其所有 P-521 椭圆曲线密码学的非混合用法，都带有一种**内置的、当 P-521 被攻破，这些非混合用法就会被禁用的预期**。也就是说，这是一种明确声明的意图： 非混合的 P-521 将在后续的一次 *单独的* 软分叉中被移除，当且仅当 P-521 灾难性崩溃时。
 
